@@ -1,0 +1,21 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local data
+data/app.db
+eval/results/*.csv
+!eval/results/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

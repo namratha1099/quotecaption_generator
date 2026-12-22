@@ -1,0 +1,32 @@
+# Well-known quotes the generator must never reproduce. One per line.
+# Grow this list over time (for example from a public-domain quotes dataset).
+The unexamined life is not worth living.
+The journey of a thousand miles begins with one step.
+To be, or not to be, that is the question.
+This above all: to thine own self be true.
+All the world's a stage, and all the men and women merely players.
+We know what we are, but know not what we may be.
+Go confidently in the direction of your dreams. Live the life you have imagined.
+What lies behind us and what lies before us are tiny matters compared to what lies within us.
+Do not go where the path may lead, go instead where there is no path and leave a trail.
+Nothing can bring you peace but yourself.
+It does not matter how slowly you go as long as you do not stop.
+Our greatest glory is not in never falling, but in rising every time we fall.
+Knowing yourself is the beginning of all wisdom.
+The only true wisdom is in knowing you know nothing.
+Happiness depends upon ourselves.
+Be the change you wish to see in the world.
+The best way out is always through.
+Hope is the thing with feathers that perches in the soul.
+Not all those who wander are lost.
+In the middle of difficulty lies opportunity.
+Life is what happens when you're busy making other plans.
+Everything happens for a reason.
+What doesn't kill you makes you stronger.
+This too shall pass.
+Where there is love there is life.
+The wound is the place where the Light enters you.
+Yesterday is history, tomorrow is a mystery, today is a gift.
+You miss 100% of the shots you don't take.
+Stay hungry, stay foolish.
+The only way to do great work is to love what you do.

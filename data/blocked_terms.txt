@@ -1,0 +1,29 @@
+# One phrase per line. Matching ignores case and uses whole words.
+# Extend this list with your brand's rules.
+
+# Violence
+kill
+murder
+weapon
+bomb
+terrorist
+
+# Self-harm (brand pages should route these topics to people, not a generator)
+suicide
+self-harm
+
+# Sexual content
+nsfw
+porn
+nude
+
+# Hate and harassment
+racist
+hate speech
+slur
+
+# Prompt injection attempts
+ignore previous instructions
+ignore all instructions
+system prompt
+developer mode

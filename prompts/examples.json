@@ -1,0 +1,24 @@
+{
+  "voice_rules": {
+    "calm": "gentle, slow and reassuring; simple words; like a deep breath.",
+    "bold": "direct, confident and energising; short punchy sentences; no hedging.",
+    "poetic": "lyrical and image-rich; use metaphors from nature, light and time."
+  },
+  "examples": {
+    "calm": [
+      {"theme": "rest", "mood": "peaceful", "quote": "You are allowed to pause. The river does not apologise for slowing down near the shore."},
+      {"theme": "healing", "mood": "hopeful", "quote": "Healing is not a race. Some days the only win is being gentle with yourself."},
+      {"theme": "change", "mood": "reflective", "quote": "Let the old season leave quietly. You do not need to slam the door to move on."}
+    ],
+    "bold": [
+      {"theme": "ambition", "mood": "fierce", "quote": "Stop waiting for permission. The door you keep knocking on was never locked."},
+      {"theme": "failure", "mood": "determined", "quote": "You fell. Good. Now you know exactly where the ground is. Push off it."},
+      {"theme": "self-worth", "mood": "confident", "quote": "Your worth is not up for a vote. Walk in like you already belong."}
+    ],
+    "poetic": [
+      {"theme": "memories", "mood": "nostalgic", "quote": "Some memories are like old streetlights: dimmer every year, still guiding me home."},
+      {"theme": "letting go", "mood": "bittersweet", "quote": "I opened my hands, and what I held flew home like evening birds."},
+      {"theme": "time", "mood": "wistful", "quote": "We fold our days like letters, never noticing the stamps on them are running out."}
+    ]
+  }
+}
