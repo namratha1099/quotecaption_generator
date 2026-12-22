@@ -88,15 +88,25 @@ curl -X POST http://localhost:8000/generate \
 
 20 theme/mood/voice cases in `eval/eval_set.csv`, scored on the product rules:
 
-| Rule | v1 (llama3.2:3b) |
+| Rule | v1 (llama3.2:3b) | 
 |------|------------------|
-| 3 quotes returned | _fill in_ |
-| Quotes 8–25 words | _fill in_ |
-| Caption 40–120 words | _fill in_ |
-| 8–15 hashtags | _fill in_ |
-| No copied quotes | _fill in_ |
-| **All rules** | _fill in_ |
-| Median latency | _fill in_ |
+| 3 quotes returned | 19/20 |
+| Quotes 8–25 words | 15/20 |
+| Caption 40–120 words | 11/20 |
+| 8–15 hashtags | 19/20 |
+| No copied quotes | 19/20 |
+| **All rules** | 10/20 |
+| Median latency | 11.1 |
+
+| Rule | v2 | 
+|------|------------------|
+| 3 quotes returned | 20/20 |
+| Quotes 5–20 words | 14/20 |
+| Caption 60–100 words | 17/20 |
+| 8–15 hashtags | 18/20 |
+| No copied quotes | 20/20 |
+| **All rules** | 11/20 |
+| Median latency | 9.5 |
 
 ## Project structure
 
