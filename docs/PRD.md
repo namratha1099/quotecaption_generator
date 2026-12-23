@@ -1,6 +1,6 @@
 # PRD: Quote and Caption Generator
 
-**Owner:** Surya · **Status:** MVP · **Timeline:** 2 sprints (4 weeks)
+**Owner:** Namratha · **Status:** MVP · **Timeline:** 2 sprints (4 weeks)
 
 ## Problem
 Writing original quotes, captions and hashtags for an Instagram quotes page takes hours a day.
