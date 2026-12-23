@@ -8,7 +8,7 @@ A GenAI tool that turns a **theme, mood and brand voice** into **3 original quot
 and hashtags** in seconds. It has safety filtering, a copied-quote check, an evaluation suite, and
 runs completely free on a local model.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** https://namsquotecaption-generator.streamlit.app/
 
 ![Demo](docs/demo.gif)
 
